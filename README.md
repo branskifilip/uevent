@@ -1,6 +1,6 @@
 # uevent - A very small C++ library for handling simple events.
 
-> Note: Though it gets the job done, this library is **very** primitive and made it for my own use.
+> Note: Though it gets the job done, this library is **very** primitive and I made it for my own use.
 
 ## Usage
 ```c++
